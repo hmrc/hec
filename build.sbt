@@ -17,8 +17,7 @@ lazy val microservice = Project(appName, file("."))
     scalaVersion := "3.3.6",
     libraryDependencies ++= AppDependencies.compile ++ AppDependencies.test,
     excludeDependencies ++= Seq(
-      ExclusionRule("com.rabbitmq", "amqp-client"),
-      ExclusionRule("io.jsonwebtoken", "jjwt-impl")
+      ExclusionRule("com.rabbitmq", "amqp-client")
     ),
     scalacOptions := Seq(
       "-Wconf:src=html/.*:s",
