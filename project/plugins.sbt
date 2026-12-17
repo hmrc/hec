@@ -8,9 +8,9 @@ resolvers += MavenRepository("HMRC-open-artefacts-maven2", "https://open.artefac
 // To resolve a bug with version 2.x.x of the scoverage plugin - https://github.com/sbt/sbt/issues/6997
 ThisBuild / libraryDependencySchemes ++= Seq("org.scala-lang.modules" %% "scala-xml" % VersionScheme.Always)
 
-addSbtPlugin("uk.gov.hmrc"               % "sbt-auto-build"     % "3.24.0")
+addSbtPlugin("uk.gov.hmrc"               % "sbt-auto-build"     % "4.0.0")
 addSbtPlugin("uk.gov.hmrc"               % "sbt-distributables" % "2.6.0")
-addSbtPlugin("org.playframework"         % "sbt-plugin"         % "3.0.9" exclude ("ch.qos.logback", "logback-core"))
+addSbtPlugin("org.playframework"         % "sbt-plugin"         % "3.0.12")
 addSbtPlugin("org.scalameta"             % "sbt-scalafmt"       % "2.5.4")
 addSbtPlugin("org.scoverage"             % "sbt-scoverage"      % "2.3.0")
 addSbtPlugin("ch.epfl.scala"             % "sbt-scalafix"       % "0.14.0")

@@ -3,8 +3,8 @@ import sbt.*
 
 object AppDependencies {
   val playVersion      = "-play-30"
-  val bootstrapVersion = "10.7.1"
-  val hmrcMongoVersion = "2.14.0"
+  val bootstrapVersion = "10.10.0"
+  val hmrcMongoVersion = "2.15.0"
   val pekkoVersion = "1.0.3" //version has to match already existing pekko version in play
 
   val compile = Seq(
@@ -15,9 +15,7 @@ object AppDependencies {
     "org.typelevel"           %% "cats-core"                         % "2.13.0",
     "uk.gov.hmrc.objectstore" %% s"object-store-client$playVersion"  % "2.6.0",
     "com.beachape"            %% "enumeratum-play"                   % "1.9.4",
-    "org.apache.commons"      % "commons-lang3"                      % "3.18.0",
-    "ch.qos.logback"          % "logback-core"                       % "1.5.21",
-    "at.yawk.lz4"             %  "lz4-java"                          % "1.10.3"
+    "org.apache.commons"      % "commons-lang3"                      % "3.18.0"
   )
 
   val test = Seq(
