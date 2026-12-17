@@ -10,7 +10,7 @@ ThisBuild / libraryDependencySchemes ++= Seq("org.scala-lang.modules" %% "scala-
 
 addSbtPlugin("uk.gov.hmrc"               % "sbt-auto-build"     % "4.0.0")
 addSbtPlugin("uk.gov.hmrc"               % "sbt-distributables" % "2.6.0")
-addSbtPlugin("org.playframework"         % "sbt-plugin"         % "3.0.10" exclude ("ch.qos.logback", "logback-core"))
+addSbtPlugin("org.playframework"         % "sbt-plugin"         % "3.0.12")
 addSbtPlugin("org.scalameta"             % "sbt-scalafmt"       % "2.5.4")
 addSbtPlugin("org.scoverage"             % "sbt-scoverage"      % "2.3.0")
 addSbtPlugin("ch.epfl.scala"             % "sbt-scalafix"       % "0.14.0")
